@@ -28,21 +28,21 @@ dev textures, cold_breath) is **copied** here for development purposes.
 ## Credits
 Proper credits will be implemented around release
 
-pine trees 
-https://tf2maps.net/threads/scotts-pine-tree-pack.48464/
-fir trees
-https://tf2maps.net/downloads/douglas-fir-trees.15367/
-dusk till dawn skybox
-https://tf2maps.net/threads/dusk-till-dawn-skyboxes.38863/
-aspen trees 
-https://tf2maps.net/downloads/aspen-trees.15280/
-breath 
-https://tf2maps.net/downloads/cold-breath.18730/
-viewcontrol wrapper
-https://tf2maps.net/downloads/vscript-point_viewcontrol-wrapper.15785/
-tower design reference
-Lex The Builder
-unsourced
--Bed
--Chain
--Bark texture
+- pine trees 
+  https://tf2maps.net/threads/scotts-pine-tree-pack.48464/
+- fir trees
+  https://tf2maps.net/downloads/douglas-fir-trees.15367/
+- dusk till dawn skybox
+  https://tf2maps.net/threads/dusk-till-dawn-skyboxes.38863/
+- aspen trees 
+  https://tf2maps.net/downloads/aspen-trees.15280/
+- breath 
+  https://tf2maps.net/downloads/cold-breath.18730/
+- viewcontrol wrapper
+  https://tf2maps.net/downloads/vscript-point_viewcontrol-wrapper.15785/
+- tower design reference
+  Lex The Builder
+- unsourced
+  -  Bed
+  -  Chain
+  -  Bark texture
