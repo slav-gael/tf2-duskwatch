@@ -1,4 +1,4 @@
-# Outpost (TF2 map)
+# Duskwatch (TF2 map)
 
 This folder lives at `Team Fortress 2/tf/custom/outpost`.
 
