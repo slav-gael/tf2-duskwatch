@@ -9,3 +9,4 @@
 *.blend2
 sound.cache
 *.cache
+*.unpacked
