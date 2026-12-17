@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_outpost/tower_spike/tower_spike"
+    "$surfaceprop" "default"
+    "$model" 1
+}

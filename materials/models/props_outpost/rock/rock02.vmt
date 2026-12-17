@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_outpost/rock/rock02"
+    "$surfaceprop" "default"
+    "$model" 1
+}

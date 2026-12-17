@@ -1,0 +1,11 @@
+# Compiled / generated - rebuild these instead of syncing them
+*.bsp
+*.ain
+*.log
+*.prt
+*.lin
+*.vmx
+*.blend1
+*.blend2
+sound.cache
+*.cache

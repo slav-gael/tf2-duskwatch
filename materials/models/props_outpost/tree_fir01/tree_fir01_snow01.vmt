@@ -1,0 +1,23 @@
+"VertexLitGeneric"
+{
+    	"$basetexture" "models/props_outpost/tree_fir01/tree_fir01_snow01"
+    	"$surfaceprop" "wood"
+    	"$model" 1
+
+	$treeSway                         "1"
+	$treeSwayHeight                   "600"
+	$treeSwayStartHeight              "0"
+	$treeSwayRadius                   "400"
+	$treeSwayStartRadius              "0.0"
+	$treeSwaySpeed                    ".8"
+	$treeSwayStrength                 "10"
+	$treeSwayScrumbleSpeed            "5"
+	$treeSwayScrumbleStrength         ".2"
+	$treeSwayScrumbleFrequency        "70"
+	$treeSwayFalloffExp               "1.5"
+	$treeSwayScrumbleFalloffExp       "1"
+	$treeSwaySpeedHighWindMultiplier  ".2"
+	$treeSwaySpeedLerpStart           "1000.0"
+	$treeSwaySpeedLerpEnd             "2500.0"
+	$treeSwayStatic 1
+}

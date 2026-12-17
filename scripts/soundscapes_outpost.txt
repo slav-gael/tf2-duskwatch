@@ -1,0 +1,20 @@
+"outpost.music_obstacle"
+{
+	"dsp"	"1"
+	"playlooping"
+	{
+		"volume"	"1.0"
+		"pitch"		"100"
+		"wave"		"#maps/outpost/sunset_of_seven_suns.wav"
+	}
+}
+
+"outpost.default"
+{
+	"dsp"	"1"
+	"playsoundscape"
+	{
+		"name"		"tf2.general_ambient"
+		"volume"	"1.0"
+	}
+}

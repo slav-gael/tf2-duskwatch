@@ -1,0 +1,4 @@
+particles_manifest
+{
+		"file"		"!particles/cold_breath.pcf"
+}

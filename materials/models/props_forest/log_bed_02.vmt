@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/props_forest/log_bed_02"
+	"$surfaceprop"	"default"
+	//"$bumpmap"	"models/props_forest/log_bed_02_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponent"	"30"
+	"$phongfresnelranges"	"[1 2 2.5]"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_outpost/cloth_tent02/cloth_tent02_skin1"
+    "$surfaceprop" "default"
+    "$model" 1
+}

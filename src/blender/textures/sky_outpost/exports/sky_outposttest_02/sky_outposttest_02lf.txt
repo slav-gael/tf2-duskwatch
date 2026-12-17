@@ -1,0 +1,8 @@
+nonice 1
+dxt5 1
+skybox 1 // Used for compiling skyboxes. This assures the edges match between each face
+clamps 1
+clampt 1
+nolod 1 // Do not use lower resolution versions of this texture regardless of texture quality settings
+nomip 1 // Do not use mipmapping for this texture. This is bugged and mips will still be generated.
+pointsample 1 // Do not filter this texture in-game.

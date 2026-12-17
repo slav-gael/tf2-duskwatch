@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"outpost/roof_tile01"
+	"%keywords"		"tf"
+	"$model"		"1"
+}

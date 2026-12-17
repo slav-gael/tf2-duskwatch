@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_outpost/twine_rope_shaped/twine_rope_shaped"
+	"$surfaceprop" "Wood_Solid"
+	"%keywords" "tf"
+
+}

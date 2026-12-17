@@ -1,0 +1,10 @@
+"eyes"
+{
+	"$basetexture" "models\VJ_mlp\autumnblaze/eyeball_l"
+	"$iris" "models\VJ_mlp\autumnblaze/pupil_l_small"
+	"$halflambert" "1"
+
+	"$ambientocclusion" "1"
+	
+	"$cloakPassEnabled" 		"1"
+}

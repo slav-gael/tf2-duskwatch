@@ -1,0 +1,10 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "cp_mountainlab/nature/rockwall001"
+	"$basetexture2" "Nature/grass_08"
+	"$blendmodulatetexture" "nature/grass_blendmask"
+	"$bumpmap" "nature/rockwall009_height-ssbump"
+    	"$ssbump" "1"
+	"%keywords" "tf"
+	"$surfaceprop" "dirt"
+}
