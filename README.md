@@ -1,6 +1,6 @@
 # Duskwatch (TF2 map)
 
-This folder lives at `Team Fortress 2/tf/custom/outpost`.
+This folder lives at `Team Fortress 2/tf/custom/duskwatch`.
 
 | Folder | Contents |
 |---|---|
@@ -17,8 +17,8 @@ dev textures, cold_breath) is **copied** here for development purposes.
 ## New machine setup
 1. Install TF2, Git for Windows, Hammer++ (if used), Blender.
 2. `git lfs install`
-3. `cd "<Steam>/steamapps/common/Team Fortress 2/tf/custom"` then `git clone <repo-url> outpost`
-4. In Hammer / CompilePal, set the BSP output folder to `tf/custom/outpost/maps`.
+3. `cd "<Steam>/steamapps/common/Team Fortress 2/tf/custom"` then `git clone <repo-url> duskwatch`
+4. In Hammer / CompilePal, set the BSP output folder to `tf/custom/duskwatch/maps`.
 
 ## Daily workflow
 - Sit down: `git pull`
