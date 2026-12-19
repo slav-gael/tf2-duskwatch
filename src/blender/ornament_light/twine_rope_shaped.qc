@@ -1,10 +1,10 @@
-$modelname "props_outpost/twine_rope_shaped/twine_rope_shaped.mdl"
+$modelname "props_duskwatch/twine_rope_shaped/twine_rope_shaped.mdl"
 
 $staticprop
 
 $body mybody	"twine_rope_shaped_reference.smd"
 
-$cdmaterials "models/props_outpost/twine_rope_shaped"
+$cdmaterials "models/props_duskwatch/twine_rope_shaped"
 
 $surfaceprop "Wood"
 

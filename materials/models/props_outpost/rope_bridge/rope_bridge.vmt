@@ -1,6 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/props_outpost/rope_bridge/rope_bridge"
-    "$surfaceprop" "wood_panel"
-    "$model" 1
-}

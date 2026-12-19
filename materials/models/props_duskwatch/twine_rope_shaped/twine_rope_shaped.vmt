@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_duskwatch/twine_rope_shaped/twine_rope_shaped"
+	"$surfaceprop" "Wood_Solid"
+	"%keywords" "tf"
+
+}

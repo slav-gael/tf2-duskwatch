@@ -1,6 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/props_outpost/wood_fence/wood_fence"
-    "$surfaceprop" "default"
-    "$model" 1
-}

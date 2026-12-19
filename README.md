@@ -6,7 +6,7 @@ This folder lives at `Team Fortress 2/tf/custom/duskwatch`.
 |---|---|
 | `maps/` | compiled BSPs, particle manifest |
 | `materials/` `models/` `sound/` `particles/` `scripts/` | game content the map uses |
-| `scripts/vscripts/outpost/` | dialogue system, ferry, main scripts |
+| `scripts/vscripts/duskwatch/` | dialogue system, ferry, main scripts |
 | `src/mapsrc/` | VMFs (`outpost.vmf` is the live one) |
 | `src/blender/` | Blender files and texture sources |
 | `src/modelsrc/` `src/materialsrc/` | QC/SMD and TGA sources for compiling |
@@ -42,6 +42,8 @@ Proper credits will be implemented around release
   https://tf2maps.net/downloads/vscript-point_viewcontrol-wrapper.15785/
 - tower design reference
   Lex The Builder
+- clouds
+  https://tf2maps.net/downloads/clouds.4210/
 - unsourced
   -  Bed
   -  Chain

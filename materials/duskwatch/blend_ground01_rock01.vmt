@@ -1,0 +1,14 @@
+"WorldVertexTransition"
+{
+    "$basetexture" "duskwatch/rock01"
+    "$basetexture2" "duskwatch/ground01"
+
+    "$surfaceprop" "rock"
+    "$surfaceprop2" "dirt"
+
+    "%tooltexture" "duskwatch/rock01"
+
+    "$blendmodulatetexture" "duskwatch/blendmod_ground01_rock01"
+
+    "%keywords" "tf"
+}	

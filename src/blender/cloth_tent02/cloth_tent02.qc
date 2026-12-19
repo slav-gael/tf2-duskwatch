@@ -1,10 +1,10 @@
-$modelname "props_outpost/cloth_tent02/cloth_tent02.mdl"
+$modelname "props_duskwatch/cloth_tent02/cloth_tent02.mdl"
 
 $staticprop
 
 $body mybody	"cloth_tent02_reference.smd"
 
-$cdmaterials "models/props_outpost/cloth_tent02"
+$cdmaterials "models/props_duskwatch/cloth_tent02"
 
 $surfaceprop "cloth"
 

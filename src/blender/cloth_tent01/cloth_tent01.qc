@@ -1,4 +1,4 @@
-$modelname "props_outpost/cloth_tent01/cloth_tent01.mdl"
+$modelname "props_duskwatch/cloth_tent01/cloth_tent01.mdl"
 
 $staticprop
 
@@ -8,7 +8,7 @@ $lod 120 {
     replacemodel "cloth_tent01_reference.smd" "cloth_tent01_reference_lod1.smd"
 }​
 
-$cdmaterials "models/props_outpost/cloth_tent01"
+$cdmaterials "models/props_duskwatch/cloth_tent01"
 
 $surfaceprop "Rock"
 

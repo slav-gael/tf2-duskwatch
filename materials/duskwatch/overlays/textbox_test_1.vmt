@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture" "duskwatch/overlays/textbox_test_1"
+   	"$translucent"  "1"
+	"%keywords"    "tf"
+    	"$hdrcolorscale" "0.7"
+}

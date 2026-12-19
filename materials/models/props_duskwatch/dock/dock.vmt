@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/dock/dock"
+    "$surfaceprop" "wood"
+    "$model" 1
+}

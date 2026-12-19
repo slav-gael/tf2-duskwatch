@@ -1,6 +1,6 @@
 $modelname "cloth_tent02"
 
-$cdmaterials "models/props_outpost/cloth_tent02/"
+$cdmaterials "models/props_duskwatch/cloth_tent02/"
 
 $surfaceprop "default"
 

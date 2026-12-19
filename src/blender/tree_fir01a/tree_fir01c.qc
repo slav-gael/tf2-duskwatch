@@ -1,4 +1,4 @@
-$modelname "props_outpost/tree_fir01/tree_fir01c.mdl"
+$modelname "props_duskwatch/tree_fir01/tree_fir01c.mdl"
 
 $staticprop
 
@@ -8,7 +8,7 @@ $lod 360 {
     replacemodel "tree_fir01c_reference.smd" "tree_fir01c_reference_lod1.smd"
 }​
 
-$cdmaterials "models/props_outpost/tree_fir01"
+$cdmaterials "models/props_duskwatch/tree_fir01"
 
 $texturegroup skinfamilies
 {

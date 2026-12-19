@@ -1,6 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/props_outpost/giant_stump01/Burnt_bark"
-    "$surfaceprop" "wood"
-    "$model" 1
-}

@@ -1,7 +1,0 @@
-"VertexLitGeneric"
-{
-
-    "$basetexture" "models/props_outpost/ornament_light/rope_net"
-    "$surfaceprop" "default"
-    "$model" 1
-}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/rock/rock01"
+    "$surfaceprop" "default"
+    "$model" 1
+}

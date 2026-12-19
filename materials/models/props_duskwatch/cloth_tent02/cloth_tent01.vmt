@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/cloth_tent02/cloth_tent02"
+    "$surfaceprop" "carpet"
+    "$model" 1
+}
