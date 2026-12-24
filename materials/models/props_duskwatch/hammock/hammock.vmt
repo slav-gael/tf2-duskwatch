@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/hammock/hammock"
+    "$surfaceprop" "default"
+    "$model" 1
+}

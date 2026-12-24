@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/lantern/lantern_glass_on"
+    "$surfaceprop" "default"
+    "$model" 1
+}

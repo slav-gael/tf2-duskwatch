@@ -1,6 +1,6 @@
 $modelname "props_duskwatch/hammock/hammock01/hammock01.mdl"
 
-$cdmaterials "props_duskwatch/models/hammock/"
+$cdmaterials "models/props_duskwatch/hammock/"
 
 $surfaceprop "default"
 

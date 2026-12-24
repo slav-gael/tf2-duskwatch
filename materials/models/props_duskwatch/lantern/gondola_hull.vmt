@@ -1,7 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/props_duskwatch/lantern/gondola_hull"
-    "$surfaceprop" "default"
-    "$model" 1
-    "$alphatest" 1
-}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/gondola/gondola"
+    "$surfaceprop" "default"
+    "$model" 1
+}

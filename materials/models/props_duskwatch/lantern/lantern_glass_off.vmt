@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/props_duskwatch/lantern/lantern_glass_off"
+    "$surfaceprop" "default"
+    "$model" 1
+    "$reflectivity" "[0.147602 0.163364 0.216366]"
+}
