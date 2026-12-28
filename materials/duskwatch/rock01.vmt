@@ -3,4 +3,5 @@
 	"$basetexture" "duskwatch/rock01"
 	"$surfaceprop" "Rock"
 	"%keywords" "tf"
+	$reflectivity "[.6 .6 .6]"
 }
